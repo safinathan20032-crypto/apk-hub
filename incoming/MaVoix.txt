@@ -1,0 +1,1 @@
+Génération phrase par phrase, avec Écouter et Refaire pour chaque phrase.
