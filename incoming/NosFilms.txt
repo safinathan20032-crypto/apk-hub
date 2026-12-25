@@ -1,1 +1,0 @@
-Quand tu tapes un titre, l'app te propose les films ou séries correspondants (année et catégorie remplies toutes seules).
